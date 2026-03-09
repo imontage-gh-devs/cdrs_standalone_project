@@ -1,0 +1,206 @@
+# CDRS Configuration for Cline Decentralized Context
+# This file configures the Corruption Detection and Recovery Service
+# for the Cline Decentralized Context project
+
+version: "1.0"
+project_type: "cline-decentralized-context"
+description: "CDRS configuration for Cline Decentralized Context project"
+
+# Core CDRS settings
+detection:
+  file_system:
+    atomic_write_check: true
+    syntax_validation: true
+    cross_reference_check: true
+    integrity_check: true
+    permission_check: true
+  context:
+    completeness_check: true
+    consistency_check: true
+    currency_check: true
+    dependency_check: true
+    size_limit_check: true
+    max_context_size_mb: 10
+  pending_changes:
+    integrity_check: true
+    dependency_check: true
+    conflict_detection: true
+    completeness_check: true
+    timestamp_validation: true
+
+recovery:
+  automatic_modes:
+    - file_repair
+    - context_restoration
+    - change_cleanup
+    - state_reconciliation
+  manual_modes:
+    - interactive_repair
+    - selective_restoration
+    - conflict_resolution
+  rollback_modes:
+    - checkpoint_rollback
+    - incremental_rollback
+    - selective_rollback
+
+integration:
+  hooks:
+    pre_operation: true
+    post_operation: true
+    error_recovery: true
+    bootstrap_integration: true
+    project_discovery_integration: true
+    critical_operation_wrapper: true
+  
+  # Project-specific integration settings
+  project_specific:
+    memory_bank_directories:
+      - "memory_bank/global_context"
+      - "memory_bank/project_context"
+      - "memory_bank/workflow_context"
+      - "memory_bank/technical_context"
+      - "memory_bank/active_context"
+    distributed_contexts_directories:
+      - "distributed_contexts/pending_changes"
+    required_files:
+      - "AGENTS.md"
+      - "README.md"
+      - "memory_bank/README.md"
+    integration_points:
+      - "bootstrap_process"
+      - "project_discovery"
+      - "change_management"
+      - "context_validation"
+
+# Custom detection rules
+custom_detection:
+  enabled: true
+  rules:
+    - name: "cline_context_validation"
+      description: "Validate Cline-specific context files"
+      pattern: "memory_bank/**/*.md"
+      validator: "custom_detection.validate_cline_context"
+    - name: "cross_project_references"
+      description: "Validate cross-project references"
+      pattern: "../**/*.md"
+      validator: "custom_detection.validate_cross_references"
+    - name: "memory_bank_structure"
+      description: "Validate memory bank directory structure"
+      pattern: "memory_bank/**/*"
+      validator: "custom_detection.validate_memory_bank_structure"
+
+# Custom recovery strategies
+custom_recovery:
+  enabled: true
+  strategies:
+    - name: "cline_context_restoration"
+      description: "Restore Cline-specific context files"
+      priority: 1
+      action: "custom_recovery.restore_cline_context"
+    - name: "memory_bank_repair"
+      description: "Repair memory bank structure"
+      priority: 2
+      action: "custom_recovery.repair_memory_bank"
+    - name: "distributed_contexts_recovery"
+      description: "Recover distributed contexts"
+      priority: 3
+      action: "custom_recovery.recover_distributed_contexts"
+
+# Performance and monitoring
+performance:
+  cache_detection_results: true
+  cache_duration_minutes: 10
+  skip_unchanged_files: true
+  parallel_file_processing: true
+  max_concurrent_operations: 4
+  resource_monitoring: true
+
+monitoring:
+  health_check_interval_minutes: 30
+  alert_threshold_issues: 5
+  log_level: "info"
+  metrics_collection: true
+  audit_trail: true
+  diagnostic_reports: true
+
+# Backup and recovery settings
+backup:
+  auto_create_checkpoints: true
+  checkpoint_interval_minutes: 30
+  max_checkpoints: 24
+  checkpoint_retention_days: 7
+  backup_on_critical_operations: true
+  backup_compression: true
+  
+  # Cline-specific backup settings
+  backup_directories:
+    - "memory_bank"
+    - "distributed_contexts"
+    - "AGENTS.md"
+    - "README.md"
+    - ".cdrs/config.yaml"
+    - ".cdrs/integration/"
+
+# Troubleshooting and self-healing
+troubleshooting:
+  auto_detect_common_issues: true
+  auto_fix_common_issues: true
+  runtime_issue_detection: true
+  self_healing_enabled: true
+  diagnostic_mode: false
+  
+  # Common issues to detect and fix
+  common_issues:
+    - "permission_issues"
+    - "disk_space"
+    - "memory_usage"
+    - "file_locks"
+    - "config_corruption"
+    - "log_file_issues"
+
+# Security settings
+security:
+  file_access_validation: true
+  backup_encryption: false  # Set to true if encryption is needed
+  audit_logging: true
+  sensitive_file_protection: true
+
+# Development and debugging
+development:
+  debug_mode: false
+  verbose_logging: false
+  simulation_mode: false
+  dry_run: false
+  
+  # Development-specific settings
+  test_mode: false
+  skip_external_calls: false
+  mock_file_operations: false
+
+# Advanced configuration
+advanced:
+  circuit_breaker_enabled: true
+  circuit_breaker_failure_threshold: 5
+  circuit_breaker_recovery_timeout: 60
+  
+  retry_enabled: true
+  retry_attempts: 3
+  retry_delay_seconds: 2
+  
+  timeout_settings:
+    detection_timeout_seconds: 300
+    recovery_timeout_seconds: 600
+    checkpoint_timeout_seconds: 180
+
+# Project metadata
+metadata:
+  created_date: "2026-03-09"
+  last_modified: "2026-03-09"
+  version: "1.0.0"
+  compatible_cdrs_version: ">=1.0.0"
+  
+  # Project information
+  project_name: "Cline Decentralized Context"
+  project_description: "Decentralized context management system for AI agents"
+  project_url: "https://github.com/imontage-gh-devs/cline_decentralized_context"
+  maintainer: "Cline Development Team"

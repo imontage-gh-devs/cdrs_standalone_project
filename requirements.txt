@@ -1,0 +1,29 @@
+# CDRS Standalone Requirements
+# Core dependencies for the Corruption Detection and Recovery Service
+
+# Core Python libraries (usually pre-installed)
+# - json (built-in)
+# - yaml (PyYAML package)
+# - argparse (built-in)
+# - sys (built-in)
+# - os (built-in)
+# - pathlib (built-in)
+# - typing (built-in)
+# - shutil (built-in)
+# - time (built-in)
+# - threading (built-in)
+# - traceback (built-in)
+# - datetime (built-in)
+
+# Required packages
+PyYAML>=5.4.0
+psutil>=5.8.0
+
+# Optional dependencies for enhanced functionality
+# colorama>=0.4.0  # For colored terminal output (optional)
+# rich>=10.0.0     # For enhanced terminal formatting (optional)
+
+# Development dependencies (for testing and development)
+# pytest>=6.0.0
+# pytest-cov>=2.0.0
+# sphinx>=4.0.0

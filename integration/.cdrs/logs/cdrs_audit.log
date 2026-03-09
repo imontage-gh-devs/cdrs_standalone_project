@@ -1,0 +1,990 @@
+2026-03-09 07:24:00,338 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:25:53,041 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:25:53,043 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:25:53,043 - CDRS - INFO - Starting corruption detection in . (type: all)
+2026-03-09 07:25:53,043 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:26:11,671 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:26:11,673 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:26:11,673 - CDRS - INFO - Starting corruption detection in .. (type: all)
+2026-03-09 07:26:11,673 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:26:30,538 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:26:30,539 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:26:30,540 - CDRS - INFO - Starting corruption detection in ../.. (type: all)
+2026-03-09 07:26:30,540 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:27:06,351 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:27:06,351 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:27:06,352 - CDRS - INFO - Starting corruption detection in c:\Users\Richa\OneDrive\Desktop\New folder\Documents\GitHub\cline_decentralized_context (type: all)
+2026-03-09 07:27:06,352 - CDRS - WARNING - Disk space low: 95.3%
+2026-03-09 07:27:06,480 - CDRS - ERROR - Command failed: 'charmap' codec can't decode byte 0x9d in position 2607: character maps to <undefined>
+2026-03-09 07:27:33,640 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:27:33,640 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:27:33,641 - CDRS - INFO - Starting corruption detection in c:\Users\Richa\OneDrive\Desktop\New folder\Documents\GitHub\cline_decentralized_context (type: file_system)
+2026-03-09 07:27:33,641 - CDRS - WARNING - Disk space low: 95.3%
+2026-03-09 07:27:33,745 - CDRS - ERROR - Command failed: 'charmap' codec can't decode byte 0x9d in position 2607: character maps to <undefined>
+2026-03-09 07:27:52,844 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:27:52,845 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:27:52,845 - CDRS - INFO - Starting corruption detection in . (type: file_system)
+2026-03-09 07:27:52,845 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:28:11,917 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:28:11,918 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:28:11,918 - CDRS - INFO - Starting corruption detection in .cdrs (type: file_system)
+2026-03-09 07:28:11,918 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:28:30,640 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:28:30,640 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:28:30,640 - CDRS - INFO - Starting corruption detection in . (type: context)
+2026-03-09 07:28:30,641 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:28:48,175 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:28:48,176 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:28:48,176 - CDRS - INFO - Starting corruption detection in .cdrs (type: context)
+2026-03-09 07:28:48,176 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:29:05,406 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:29:05,407 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:29:05,407 - CDRS - INFO - Starting corruption detection in .cdrs (type: pending_changes)
+2026-03-09 07:29:05,407 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:29:30,375 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:29:30,377 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:29:30,379 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:29:30,379 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:29:47,451 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:29:47,452 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:29:47,452 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:29:47,453 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:30:03,136 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:30:03,137 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:30:03,137 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:30:03,137 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:30:19,909 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:30:19,910 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:30:19,910 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:30:19,910 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:30:37,566 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:30:37,567 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:30:37,567 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:30:37,567 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:30:55,373 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:30:55,375 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:30:55,376 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:30:55,376 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:31:22,450 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:31:22,451 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:31:22,451 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:31:22,451 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:31:40,046 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:31:40,047 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:31:40,047 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:31:40,047 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:32:00,957 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:32:00,958 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:32:00,958 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:32:00,958 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:32:18,752 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:32:18,753 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:32:18,753 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:32:18,753 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:32:37,561 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:32:37,562 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:32:37,562 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:32:37,562 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:32:59,650 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:32:59,652 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:32:59,653 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:32:59,653 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:33:17,401 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:33:17,401 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:33:17,402 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:33:17,402 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:33:36,765 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:33:36,766 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:33:36,766 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:33:36,766 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:33:55,495 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:33:55,495 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:33:55,496 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:33:55,496 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:34:12,944 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:34:12,945 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:34:12,945 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:34:12,946 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:34:31,377 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:34:31,378 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:34:31,378 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:34:31,378 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:34:50,115 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:34:50,116 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:34:50,116 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:34:50,116 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:35:07,426 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:35:07,427 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:35:07,427 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:35:07,427 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:35:29,658 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:35:29,659 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:35:29,659 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:35:29,660 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:35:47,140 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:35:47,141 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:35:47,141 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:35:47,141 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:36:05,329 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:36:05,330 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:36:05,330 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:36:05,330 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:36:23,014 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:36:23,015 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:36:23,016 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:36:23,016 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:36:41,756 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:36:41,757 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:36:41,757 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:36:41,757 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:37:01,505 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:37:01,506 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:37:01,506 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:37:01,506 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:37:20,270 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:37:20,271 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:37:20,272 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:37:20,272 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:37:37,911 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:37:37,912 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:37:37,912 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:37:37,912 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:37:55,767 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:37:55,768 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:37:55,768 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:37:55,768 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:38:18,960 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:38:18,961 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:38:18,961 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:38:18,962 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:38:37,003 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:38:37,004 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:38:37,005 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:38:37,005 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:38:54,839 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:38:54,840 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:38:54,840 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:38:54,840 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:39:22,637 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:39:22,638 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:39:22,638 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:39:22,638 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:39:37,770 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:39:37,771 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:39:37,771 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:39:37,771 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:39:55,090 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:39:55,091 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:39:55,092 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:39:55,092 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:40:12,220 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:40:12,221 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:40:12,221 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:40:12,221 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:40:29,025 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:40:29,026 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:40:29,026 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:40:29,027 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:40:46,050 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:40:46,051 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:40:46,051 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:40:46,051 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:41:44,374 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:41:44,375 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:41:44,375 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:41:44,375 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:42:01,645 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:42:01,646 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:42:01,646 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:42:01,646 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:42:17,367 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:42:17,368 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:42:17,368 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:42:17,368 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:42:33,970 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:42:33,971 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:42:33,972 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:42:33,972 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:42:57,038 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:42:57,039 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:42:57,039 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:42:57,039 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:43:12,792 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:43:12,793 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:43:12,793 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:43:12,793 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:43:29,438 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:43:29,439 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:43:29,439 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:43:29,439 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:43:44,946 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:43:44,948 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:43:44,948 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:43:44,948 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:44:01,927 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:44:01,930 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:44:01,930 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:44:01,930 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:44:18,824 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:44:18,825 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:44:18,826 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:44:18,826 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:44:35,875 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:44:35,876 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:44:35,876 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:44:35,876 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:44:51,677 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:44:51,678 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:44:51,678 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:44:51,678 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:45:07,817 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:45:07,818 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:45:07,818 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:45:07,819 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:45:26,124 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:45:26,125 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:45:26,125 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:45:26,125 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:45:43,203 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:45:43,204 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:45:43,204 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:45:43,205 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:46:00,334 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:46:00,335 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:46:00,335 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:46:00,335 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:46:16,040 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:46:16,041 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:46:16,041 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:46:16,041 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:46:36,861 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:46:36,862 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:46:36,862 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:46:36,862 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:46:55,439 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:46:55,440 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:46:55,441 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:46:55,441 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:47:15,328 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:47:15,330 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:47:15,330 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:47:15,330 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:47:32,593 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:47:32,594 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:47:32,594 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:47:32,594 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:47:52,910 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:47:52,911 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:47:52,912 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:47:52,912 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:48:10,646 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:48:10,647 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:48:10,647 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:48:10,647 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:48:30,733 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:48:30,733 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:48:30,734 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:48:30,734 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:48:47,790 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:48:47,790 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:48:47,790 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:48:47,791 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:49:04,956 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:49:04,957 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:49:04,957 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:49:04,957 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:49:23,815 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:49:23,816 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:49:23,817 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:49:23,817 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:49:41,998 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:49:41,999 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:49:41,999 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:49:41,999 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:49:56,701 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:49:56,702 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:49:56,702 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:49:56,702 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:50:18,351 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:50:18,352 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:50:18,352 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:50:18,352 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:50:34,896 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:50:34,902 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:50:34,902 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:50:34,902 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:50:56,985 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:50:56,985 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:50:56,985 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:50:56,986 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:51:19,747 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:51:19,747 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:51:19,748 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:51:19,748 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:51:39,218 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:51:39,219 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:51:39,219 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:51:39,219 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:52:01,174 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:52:01,175 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:52:01,176 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:52:01,176 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:52:17,733 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:52:17,734 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:52:17,734 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:52:17,734 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:52:35,859 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:52:35,860 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:52:35,860 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:52:35,861 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:52:52,806 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:52:52,807 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:52:52,807 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:52:52,807 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:53:08,086 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:53:08,087 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:53:08,087 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:53:08,087 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:53:25,894 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:53:25,895 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:53:25,895 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:53:25,895 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:53:44,104 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:53:44,105 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:53:44,105 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:53:44,105 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:54:03,935 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:54:03,936 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:54:03,936 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:54:03,937 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:54:21,340 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:54:21,342 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:54:21,343 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:54:21,343 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:54:41,357 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:54:41,358 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:54:41,358 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:54:41,358 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:55:00,409 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:55:00,409 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:55:00,410 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:55:00,410 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:55:20,248 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:55:20,249 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:55:20,249 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:55:20,249 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:55:37,286 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:55:37,287 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:55:37,287 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:55:37,287 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:55:56,618 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:55:56,619 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:55:56,619 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:55:56,620 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:56:18,060 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:56:18,061 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:56:18,061 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:56:18,061 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:56:35,247 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:56:35,247 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:56:35,248 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:56:35,248 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:56:52,983 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:56:52,984 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:56:52,984 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:56:52,985 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:57:09,905 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:57:09,906 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:57:09,907 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:57:09,907 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:57:26,883 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:57:26,884 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:57:26,884 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:57:26,884 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:57:45,407 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:57:45,408 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:57:45,408 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:57:45,408 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:58:03,574 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:58:03,574 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:58:03,574 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:58:03,574 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:58:20,284 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:58:20,285 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:58:20,285 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:58:20,285 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:58:40,164 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:58:40,165 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:58:40,165 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:58:40,165 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:58:58,864 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:58:58,865 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:58:58,866 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:58:58,866 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:59:16,841 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:59:16,842 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:59:16,842 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:59:16,842 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:59:33,148 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:59:33,149 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:59:33,149 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:59:33,149 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 07:59:52,060 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 07:59:52,061 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 07:59:52,061 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 07:59:52,061 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:00:17,799 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:00:17,799 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:00:17,800 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:00:17,800 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:00:39,203 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:00:39,205 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:00:39,206 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:00:39,206 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:01:02,962 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:01:02,963 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:01:02,964 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:01:02,964 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:01:30,668 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:01:30,668 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:01:30,669 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:01:30,669 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:01:49,967 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:01:49,968 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:01:49,968 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:01:49,968 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:02:09,702 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:02:09,703 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:02:09,703 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:02:09,703 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:02:31,562 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:02:31,563 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:02:31,563 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:02:31,563 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:02:51,427 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:02:51,428 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:02:51,428 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:02:51,428 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:03:09,471 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:03:09,472 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:03:09,473 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:03:09,473 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:03:27,061 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:03:27,062 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:03:27,063 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:03:27,063 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:03:44,475 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:03:44,476 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:03:44,476 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:03:44,476 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:04:03,220 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:04:03,221 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:04:03,221 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:04:03,221 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:04:28,365 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:04:28,366 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:04:28,366 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:04:28,366 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:04:49,973 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:04:49,975 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:04:49,975 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:04:49,976 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:05:07,459 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:05:07,460 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:05:07,460 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:05:07,460 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:05:28,874 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:05:28,875 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:05:28,875 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:05:28,875 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:05:47,533 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:05:47,534 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:05:47,534 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:05:47,534 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:06:05,760 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:06:05,761 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:06:05,761 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:06:05,762 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:06:36,370 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:06:36,371 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:06:36,372 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:06:36,372 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:06:55,843 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:06:55,844 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:06:55,846 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:06:55,846 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:07:13,975 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:07:13,976 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:07:13,976 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:07:13,977 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:07:36,215 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:07:36,216 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:07:36,216 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:07:36,216 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:07:54,828 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:07:54,829 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:07:54,829 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:07:54,830 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:08:12,654 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:08:12,655 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:08:12,655 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:08:12,655 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:08:30,986 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:08:30,987 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:08:30,988 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:08:30,988 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:08:48,379 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:08:48,380 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:08:48,380 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:08:48,380 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:09:06,855 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:09:06,857 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:09:06,857 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:09:06,857 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:09:25,659 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:09:25,660 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:09:25,660 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:09:25,660 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:09:42,904 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:09:42,904 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:09:42,905 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:09:42,905 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:10:01,712 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:10:01,713 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:10:01,713 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:10:01,713 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:10:30,180 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:10:30,182 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:10:30,182 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:10:30,182 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:10:49,414 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:10:49,415 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:10:49,415 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:10:49,416 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:11:17,485 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:11:17,486 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:11:17,486 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:11:17,487 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:11:35,872 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:11:35,873 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:11:35,873 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:11:35,873 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:11:53,077 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:11:53,078 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:11:53,079 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:11:53,079 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:12:10,044 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:12:10,045 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:12:10,045 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:12:10,045 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:12:37,182 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:12:37,183 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:12:37,183 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:12:37,183 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:12:52,902 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:12:52,903 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:12:52,903 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:12:52,903 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:13:09,582 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:13:09,583 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:13:09,583 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:13:09,583 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:13:29,596 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:13:29,597 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:13:29,597 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:13:29,597 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:13:46,820 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:13:46,821 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:13:46,822 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:13:46,822 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:14:03,190 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:14:03,192 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:14:03,194 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:14:03,194 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:14:23,327 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:14:23,330 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:14:23,330 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:14:23,331 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:14:46,220 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:14:46,221 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:14:46,221 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:14:46,221 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:15:08,188 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:15:08,189 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:15:08,189 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:15:08,189 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:15:27,689 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:15:27,690 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:15:27,690 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:15:27,690 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:15:44,010 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:15:44,011 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:15:44,011 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:15:44,012 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:15:59,376 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:15:59,377 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:15:59,377 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:15:59,377 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:16:17,936 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:16:17,936 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:16:17,937 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:16:17,937 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:16:42,148 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:16:42,149 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:16:42,150 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:16:42,150 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:17:09,297 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:17:09,298 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:17:09,298 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:17:09,298 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:17:26,515 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:17:26,516 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:17:26,516 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:17:26,516 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:17:46,486 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:17:46,487 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:17:46,487 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:17:46,487 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:18:12,259 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:18:12,260 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:18:12,261 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:18:12,261 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:18:31,861 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:18:31,862 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:18:31,862 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:18:31,862 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:18:49,821 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:18:49,822 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:18:49,822 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:18:49,822 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:19:10,347 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:19:10,347 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:19:10,348 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:19:10,348 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:19:30,283 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:19:30,284 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:19:30,284 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:19:30,284 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:19:51,457 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:19:51,458 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:19:51,458 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:19:51,458 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:20:10,664 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:20:10,665 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:20:10,665 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:20:10,665 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:20:27,555 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:20:27,556 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:20:27,556 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:20:27,556 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:20:58,372 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:20:58,373 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:20:58,373 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:20:58,373 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:21:17,814 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:21:17,815 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:21:17,815 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:21:17,815 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:21:35,561 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:21:35,562 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:21:35,562 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:21:35,562 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:21:53,152 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:21:53,153 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:21:53,153 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:21:53,153 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:22:21,300 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:22:21,302 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:22:21,303 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:22:21,303 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:22:38,535 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:22:38,536 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:22:38,536 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:22:38,536 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:23:18,972 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:23:18,973 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:23:18,973 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:23:18,973 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:23:47,753 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:23:47,755 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:23:47,756 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:23:47,756 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:24:11,886 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:24:11,887 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:24:11,887 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:24:11,887 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:24:32,002 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:24:32,002 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:24:32,003 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:24:32,003 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:24:49,298 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:24:49,299 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:24:49,299 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:24:49,299 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:25:08,180 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:25:08,181 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:25:08,181 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:25:08,181 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:25:24,119 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:25:24,120 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:25:24,120 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:25:24,120 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:25:46,713 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:25:46,714 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:25:46,714 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:25:46,714 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:26:03,832 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:26:03,833 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:26:03,834 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:26:03,834 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:26:20,375 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:26:20,376 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:26:20,376 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:26:20,376 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:26:42,669 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:26:42,670 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:26:42,670 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:26:42,670 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:27:02,225 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:27:02,226 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:27:02,228 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:27:02,228 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:27:21,761 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:27:21,762 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:27:21,762 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:27:21,762 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:27:40,344 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:27:40,345 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:27:40,345 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:27:40,345 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:27:57,420 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:27:57,421 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:27:57,421 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:27:57,421 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:28:13,818 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:28:13,819 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:28:13,819 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:28:13,819 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:28:35,528 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:28:35,529 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:28:35,529 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:28:35,529 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:28:58,436 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:28:58,437 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:28:58,437 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:28:58,437 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:29:31,453 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:29:31,454 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:29:31,457 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:29:31,457 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:29:51,734 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:29:51,735 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:29:51,735 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:29:51,735 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:30:09,646 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:30:09,647 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:30:09,647 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:30:09,647 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:30:27,984 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:30:27,985 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:30:27,985 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:30:27,985 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:30:50,384 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:30:50,386 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:30:50,387 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:30:50,388 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:31:23,703 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:31:23,704 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:31:23,704 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:31:23,705 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:31:43,848 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:31:43,849 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:31:43,849 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:31:43,849 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:32:12,174 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:32:12,175 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:32:12,175 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:32:12,175 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:32:33,615 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:32:33,616 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:32:33,616 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:32:33,616 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:32:49,731 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:32:49,732 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:32:49,732 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:32:49,732 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:33:15,261 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:33:15,262 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:33:15,262 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:33:15,263 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:33:31,704 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:33:31,705 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:33:31,705 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:33:31,705 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:33:50,045 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:33:50,046 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:33:50,047 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:33:50,047 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:34:08,035 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:34:08,036 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:34:08,036 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:34:08,036 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:34:25,667 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:34:25,668 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:34:25,668 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:34:25,668 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:34:44,815 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:34:44,816 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:34:44,816 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:34:44,816 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:35:02,773 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:35:02,774 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:35:02,774 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:35:02,774 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:35:19,248 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:35:19,248 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:35:19,249 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:35:19,249 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:35:41,991 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:35:41,992 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:35:41,992 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:35:41,992 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:36:00,708 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:36:00,709 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:36:00,709 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:36:00,709 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:36:22,311 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:36:22,312 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:36:22,313 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:36:22,313 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:36:57,813 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:36:57,815 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:36:57,816 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:36:57,816 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:37:17,167 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:37:17,168 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:37:17,170 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:37:17,170 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:37:35,991 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:37:35,993 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:37:35,993 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:37:35,993 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:37:58,843 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:37:58,845 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:37:58,845 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:37:58,845 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:38:19,246 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:38:19,247 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:38:19,247 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:38:19,247 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:38:39,491 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:38:39,492 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:38:39,492 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:38:39,492 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:39:00,347 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:39:00,348 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:39:00,348 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:39:00,348 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:39:20,568 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:39:20,569 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:39:20,569 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:39:20,569 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:39:41,912 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:39:41,913 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:39:41,913 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:39:41,913 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:40:02,172 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:40:02,173 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:40:02,173 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:40:02,173 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:40:20,924 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:40:20,925 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:40:20,925 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:40:20,925 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:40:50,521 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:40:50,522 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:40:50,522 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:40:50,523 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:41:06,021 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:41:06,022 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:41:06,022 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:41:06,022 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:41:23,620 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:41:23,620 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:41:23,621 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:41:23,621 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:41:38,848 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:41:38,849 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:41:38,849 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:41:38,849 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:41:54,742 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:41:54,742 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:41:54,743 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:41:54,743 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:42:17,330 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:42:17,330 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:42:17,331 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:42:17,331 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:42:33,033 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:42:33,034 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:42:33,034 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:42:33,034 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:42:48,578 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:42:48,579 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:42:48,579 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:42:48,579 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:43:03,084 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:43:03,085 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:43:03,085 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:43:03,085 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:43:23,317 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:43:23,318 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:43:23,318 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:43:23,318 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:43:44,519 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:43:44,520 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:43:44,520 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:43:44,520 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:43:59,711 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:43:59,712 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:43:59,712 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:43:59,712 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:44:19,865 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:44:19,865 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:44:19,865 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:44:19,866 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:44:37,881 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:44:37,882 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:44:37,882 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:44:37,882 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 08:44:59,310 - CDRS - WARNING - Config file not found: .cdrs\config.yaml, using defaults
+2026-03-09 08:44:59,310 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 08:44:59,310 - CDRS - INFO - Starting corruption detection in .cdrs (type: all)
+2026-03-09 08:44:59,311 - CDRS - ERROR - Command failed: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 10:13:42,178 - CDRS - INFO - Loaded base defaults from: C:\Users\Richa\OneDrive\Desktop\New folder\Documents\GitHub\cline_decentralized_context\.cdrs\templates\base-template.yaml
+2026-03-09 10:13:42,179 - CDRS - INFO - Loaded 1 configuration sources with hierarchical merging
+2026-03-09 10:13:42,179 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 10:13:42,180 - CDRS - INFO - Starting corruption detection in . (type: file_system)
+2026-03-09 10:13:42,180 - CDRS - WARNING - Error checking disk space: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 10:13:42,184 - CDRS - INFO - Corruption detection completed successfully in .
+2026-03-09 10:15:14,300 - CDRS - INFO - Loaded base defaults from: C:\Users\Richa\OneDrive\Desktop\New folder\Documents\GitHub\cline_decentralized_context\.cdrs\templates\base-template.yaml
+2026-03-09 10:15:14,301 - CDRS - INFO - Loaded 1 configuration sources with hierarchical merging
+2026-03-09 10:15:14,302 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 10:15:14,302 - CDRS - INFO - Starting corruption detection in . (type: file_system)
+2026-03-09 10:15:14,302 - CDRS - WARNING - Error checking disk space: [WinError 3] The system cannot find the path specified: ''
+2026-03-09 10:15:14,310 - CDRS - WARNING - Corruption detection found 1 issues in .
+2026-03-09 10:15:30,358 - CDRS - INFO - Loaded base defaults from: C:\Users\Richa\OneDrive\Desktop\New folder\Documents\GitHub\cline_decentralized_context\.cdrs\templates\base-template.yaml
+2026-03-09 10:15:30,360 - CDRS - INFO - Loaded 1 configuration sources with hierarchical merging
+2026-03-09 10:15:30,360 - CDRS - INFO - CDRS initialized successfully
+2026-03-09 10:15:30,360 - CDRS - INFO - Starting corruption detection in C:\Users\Richa\AppData\Local\Temp\tmp6tsjrm6_ (type: file_system)
+2026-03-09 10:15:30,360 - CDRS - WARNING - Disk space low: 95.3%
+2026-03-09 10:15:30,361 - CDRS - INFO - Corruption detection completed successfully in C:\Users\Richa\AppData\Local\Temp\tmp6tsjrm6_
+2026-03-09 10:15:30,362 - CDRS - INFO - Creating checkpoint for C:\Users\Richa\AppData\Local\Temp\tmp6tsjrm6_
+2026-03-09 10:15:30,362 - CDRS - ERROR - Failed to create checkpoint: [Errno 2] No such file or directory: 'C:\\Users\\Richa\\AppData\\Local\\Temp\\tmp6tsjrm6_\\.cdrs\\backups\\checkpoints\\checkpoint_1773076530\\metadata.json'
+2026-03-09 10:15:30,363 - CDRS - INFO - Starting corruption repair in C:\Users\Richa\AppData\Local\Temp\tmp6tsjrm6_ (mode: auto)
+2026-03-09 10:15:30,363 - CDRS - INFO - Creating checkpoint for C:\Users\Richa\AppData\Local\Temp\tmp6tsjrm6_
+2026-03-09 10:15:30,363 - CDRS - ERROR - Failed to create checkpoint: [Errno 2] No such file or directory: 'C:\\Users\\Richa\\AppData\\Local\\Temp\\tmp6tsjrm6_\\.cdrs\\backups\\checkpoints\\checkpoint_1773076530\\metadata.json'
+2026-03-09 10:15:30,364 - CDRS - INFO - Starting corruption detection in C:\Users\Richa\AppData\Local\Temp\tmp6tsjrm6_ (type: file)
+2026-03-09 10:15:30,364 - CDRS - WARNING - Disk space low: 95.3%
+2026-03-09 10:15:30,364 - CDRS - INFO - Corruption detection completed successfully in C:\Users\Richa\AppData\Local\Temp\tmp6tsjrm6_
+2026-03-09 10:15:30,364 - CDRS - INFO - Corruption repair completed successfully in C:\Users\Richa\AppData\Local\Temp\tmp6tsjrm6_
